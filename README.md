@@ -1,10 +1,38 @@
+<div align="center">
+
 # Antiliso · Finanças pessoais
+
+**Controle financeiro completo, grátis e privado: seus dados ficam no seu aparelho.**
+
+**A complete, free and private personal finance app. Your data stays on your device.**
+
+[![Baixar / Download](https://img.shields.io/github/v/release/Dokaxz/prumo-antiliso?label=baixar%20%2F%20download&style=for-the-badge&color=ffffff&labelColor=111)](https://github.com/Dokaxz/prumo-antiliso/releases/latest)
+![React](https://img.shields.io/badge/React_19-111?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript)
+![PWA](https://img.shields.io/badge/PWA-offline-111?style=for-the-badge)
+![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-111?style=for-the-badge)
+
+<img src="docs/inicio.jpg" alt="Painel inicial do Antiliso com dados de demonstração" width="800">
+
+</div>
 
 Aplicativo completo de controle financeiro ("liso" é quem fica sem dinheiro; o Antiliso é para não ficar), em preto e branco: contas, cartões de crédito com faturas e parcelas, assinaturas, metas, orçamento, investimentos, relatórios e calendário.
 
+- **Cartões de verdade:** fechamento, vencimento, melhor dia de compra, parcelas que caem na fatura certa e limite disponível.
+- **Importa o extrato do banco** (OFX ou CSV) sem pedir senha, e não duplica lançamentos.
+- **Funciona sem internet** e vira app no celular (iPhone e Android).
+- **Sincronização opcional** entre PC e celular com uma conta grátis sua no Supabase.
+- **Cálculos em centavos inteiros**, cobertos por testes: nunca tem erro de arredondamento.
+
+<img src="docs/cartoes.jpg" alt="Tela de cartões de crédito do Antiliso" width="800">
+
+> **English:** Antiliso is a Brazilian Portuguese personal finance app (React + TypeScript, offline-first PWA). It handles bank accounts, credit cards with statements and installments, subscriptions, goals, budgets, investments and reports. It imports OFX/CSV bank statements and can sync between devices through your own free Supabase project. Data is stored locally in IndexedDB. To run it: `npm install && npm run dev`. Translations and contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Como abrir (o jeito fácil)
 
-1. Abra a pasta `D:\Doka\prumo`.
+O mais simples é baixar o **Antiliso.exe** em [Releases](https://github.com/Dokaxz/prumo-antiliso/releases/latest) e dar dois cliques (veja a seção abaixo). Para rodar a partir do código:
+
+1. Instale o [Node.js](https://nodejs.org), baixe este repositório e abra a pasta dele.
 2. Dê **dois cliques em `Abrir Antiliso.bat`**.
 3. O navegador abre sozinho em **http://localhost:4173**. Deixe a janela preta aberta enquanto usa o app; para fechar o Antiliso, feche essa janela.
 
@@ -14,7 +42,7 @@ Na primeira vez ele instala o que precisa (1–2 minutos, precisa de internet). 
 
 ## Antiliso.exe (Windows, sem instalar nada)
 
-Na pasta do app há o **Antiliso.exe**: um único arquivo que abre o Antiliso sem precisar instalar nada (nem Node).
+Em [Releases](https://github.com/Dokaxz/prumo-antiliso/releases/latest) há o **Antiliso.exe**: um único arquivo que abre o Antiliso sem precisar instalar nada (nem Node).
 
 - **Dois cliques** abrem o app no navegador e uma janela preta com o **QR code para o celular** (mesmo Wi-Fi). Feche a janela para encerrar.
 - **Na primeira vez**, o Windows pergunta se o Antiliso pode usar a rede: clique em **Permitir acesso** — sem isso, o celular não conecta pelo exe. Se a pergunta não aparecer, libere em *Segurança do Windows › Firewall e proteção de rede › Permitir um aplicativo pelo firewall › Permitir outro aplicativo* (escolha o Antiliso.exe e marque **Pública**). O `Abrir Antiliso.bat` já funciona com o celular sem essa etapa.
@@ -62,7 +90,7 @@ Pronto: o Antiliso vira um ícone na Tela de Início, abre em tela cheia e **fun
 
 1. No computador, abra o Antiliso pelo `Abrir Antiliso.bat`. A janela preta mostra o endereço para o celular e um QR code.
 2. Conecte o celular **no mesmo Wi-Fi** da casa.
-3. Aponte a **câmera do celular para o QR code** e toque no link. O QR também aparece no app do computador: ícone de **celular** no topo (ou Configurações › Celular). Se preferir, digite o endereço no navegador do celular (algo como `http://192.168.15.196:4173`).
+3. Aponte a **câmera do celular para o QR code** e toque no link. O QR também aparece no app do computador: ícone de **celular** no topo (ou Configurações › Celular). Se preferir, digite o endereço no navegador do celular (algo como `http://192.168.0.10:4173`).
 4. Para abrir como aplicativo, adicione à tela inicial:
    - **iPhone (Safari):** botão Compartilhar › *Adicionar à Tela de Início*.
    - **Android (Chrome):** menu ⋮ › *Adicionar à tela inicial* (ou *Instalar app*).

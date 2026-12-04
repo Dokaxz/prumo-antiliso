@@ -4,7 +4,7 @@ Aplicativo completo de controle financeiro ("liso" é quem fica sem dinheiro; o 
 
 ## Como abrir (o jeito fácil)
 
-1. Abra a pasta `D:\Doka\prumo`.
+1. Abra a pasta do Antiliso.
 2. Dê **dois cliques em `Abrir Antiliso.bat`**.
 3. O navegador abre sozinho em **http://localhost:4173**. Deixe a janela preta aberta enquanto usa o app; para fechar o Antiliso, feche essa janela.
 
@@ -62,7 +62,7 @@ Pronto: o Antiliso vira um ícone na Tela de Início, abre em tela cheia e **fun
 
 1. No computador, abra o Antiliso pelo `Abrir Antiliso.bat`. A janela preta mostra o endereço para o celular e um QR code.
 2. Conecte o celular **no mesmo Wi-Fi** da casa.
-3. Aponte a **câmera do celular para o QR code** e toque no link. O QR também aparece no app do computador: ícone de **celular** no topo (ou Configurações › Celular). Se preferir, digite o endereço no navegador do celular (algo como `http://192.168.15.196:4173`).
+3. Aponte a **câmera do celular para o QR code** e toque no link. O QR também aparece no app do computador: ícone de **celular** no topo (ou Configurações › Celular). Se preferir, digite o endereço no navegador do celular (algo como `http://192.168.0.10:4173`).
 4. Para abrir como aplicativo, adicione à tela inicial:
    - **iPhone (Safari):** botão Compartilhar › *Adicionar à Tela de Início*.
    - **Android (Chrome):** menu ⋮ › *Adicionar à tela inicial* (ou *Instalar app*).
