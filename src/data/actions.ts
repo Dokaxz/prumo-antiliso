@@ -205,7 +205,10 @@ export async function openAttachment(att: Attachment): Promise<void> {
   const repo = st().repo
   const f = await repo?.getFile(att.id)
   if (!f) throw new Error('Arquivo não encontrado neste dispositivo')
-  const url = URL.createObjectURL(f.blob)
+  // O tipo pode vir de um backup ou da nuvem: só abre direto imagem/PDF. Qualquer outro tipo
+  // (ex.: text/html) rodaria na mesma origem do app, então vira download.
+  const blob = ALLOWED.test(f.blob.type) ? f.blob : new Blob([f.blob], { type: 'application/octet-stream' })
+  const url = URL.createObjectURL(blob)
   window.open(url, '_blank', 'noopener')
   setTimeout(() => URL.revokeObjectURL(url), 60_000)
 }
