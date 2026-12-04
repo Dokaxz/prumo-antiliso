@@ -48,6 +48,8 @@ function csvValue(v: Cell, type: ColumnType = 'text'): string {
   else if (type === 'date' && typeof v === 'string' && isISODate(v)) s = formatDate(v)
   else if (type === 'number' && typeof v === 'number') s = String(v).replace('.', ',')
   else s = String(v)
+  // Texto começando com = + - @ vira fórmula no Excel (ex.: descrição de PIX importada de extrato).
+  if (type === 'text' && /^[=+\-@\t\r]/.test(s)) s = `'${s}`
   return /[";\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s
 }
 
