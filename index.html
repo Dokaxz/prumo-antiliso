@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark" data-palette="mono">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Antiliso" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Antiliso — gestão financeira pessoal: contas, cartões, faturas, metas e investimentos." />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Antiliso · Finanças pessoais</title>
+    <script>
+      // Aplica o tema antes da primeira pintura para evitar flash de cor.
+      (function () {
+        try {
+          var boot = JSON.parse(localStorage.getItem('prumo:boot') || '{}');
+          var pref = boot.theme || 'dark';
+          var dark = pref === 'system' ? window.matchMedia('(prefers-color-scheme: dark)').matches : pref === 'dark';
+          var root = document.documentElement;
+          root.dataset.theme = dark ? 'dark' : 'light';
+          var sb = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]');
+          if (sb) sb.setAttribute('content', dark ? 'black-translucent' : 'default');
+          root.dataset.palette = boot.mono === false ? 'color' : 'mono';
+          if (boot.mono === false && boot.primary) root.style.setProperty('--primary', boot.primary);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
