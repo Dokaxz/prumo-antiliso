@@ -44,7 +44,7 @@ function asset(rel) {
     }
   } else {
     const p = path.resolve(DIST, rel)
-    if (p.startsWith(DIST) && fs.existsSync(p) && fs.statSync(p).isFile()) buf = fs.readFileSync(p)
+    if (p.startsWith(DIST + path.sep) && fs.existsSync(p) && fs.statSync(p).isFile()) buf = fs.readFileSync(p)
   }
   cache.set(rel, buf)
   return buf
@@ -105,7 +105,7 @@ const server = http.createServer((req, res) => {
   }
   if (pathname === '/rede.json') return send(res, 200, MIME['.json'], Buffer.from(rede), 'no-store', req.method === 'HEAD')
   let rel = pathname.replace(/^\/+/, '')
-  if (rel.split('/').includes('..')) {
+  if (rel.includes('\\') || rel.split('/').includes('..')) {
     res.writeHead(400)
     return res.end()
   }
