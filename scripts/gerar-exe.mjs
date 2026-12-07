@@ -37,8 +37,8 @@ execFileSync(rcedit, [
   '--set-version-string', 'InternalName', 'Antiliso',
   '--set-version-string', 'OriginalFilename', 'Antiliso.exe',
   '--set-version-string', 'LegalCopyright', 'Uso pessoal',
-  '--set-file-version', '1.0.0',
-  '--set-product-version', '1.0.0',
+  '--set-file-version', '1.1.0',
+  '--set-product-version', '1.1.0',
 ])
 
 console.log('5/5  Embutindo o app no executável...')

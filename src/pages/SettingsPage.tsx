@@ -243,13 +243,13 @@ export default function SettingsPage() {
             <Switch checked={s.reduceMotion} onChange={(v) => set({ reduceMotion: v })} label="Reduzir animações" />
           </Panel>
           <Panel className="space-y-5 p-5">
-            <Field label="Cores do app" hint={s.monochrome ? 'Preto e branco: cor aparece só em alertas importantes (vencido, atrasado).' : 'Escolha a cor principal e a de destaque abaixo.'}>
+            <Field label="Cores do app" hint={s.monochrome ? 'Dourado só nos botões e no que está selecionado. Outras cores aparecem só em alertas importantes (vencido, atrasado).' : 'Escolha a cor principal e a de destaque abaixo.'}>
               <Segmented
                 block
                 value={s.monochrome ? 'mono' : 'color'}
                 onChange={(v) => set({ monochrome: v === 'mono' })}
                 options={[
-                  { value: 'mono', label: 'Preto e branco' },
+                  { value: 'mono', label: 'Preto, branco e dourado' },
                   { value: 'color', label: 'Coloridas' },
                 ]}
               />

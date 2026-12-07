@@ -288,7 +288,7 @@ export const NotificationPrefsSchema = z.object({
 export const SettingsSchema = z.object({
   profileName: z.string().default(''),
   theme: z.enum(['dark', 'light', 'system']).default('dark'),
-  /** Identidade preto e branco (padrão). Desligado, usa a cor principal e a de destaque. */
+  /** Identidade preto e branco com dourado nos destaques (padrão). Desligado, usa a cor principal e a de destaque. */
   monochrome: z.boolean().default(true),
   primaryColor: color.default('#2F6BFF'),
   accentColor: color.default('#7C6CF0'),
